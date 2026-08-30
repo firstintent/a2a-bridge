@@ -1,3 +1,5 @@
+
+
 # a2a-bridge
 
 [![CI](https://github.com/firstintent/a2a-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/firstintent/a2a-bridge/actions/workflows/ci.yml)
@@ -86,7 +88,7 @@ export A2A_BRIDGE_CONTROL_URL=ws://<server-ip>:4512/ws
 ```bash
 git clone https://github.com/firstintent/a2a-bridge.git
 cd a2a-bridge
-bun install && bun run build:plugin
+bun install && bun run build:cli && bun run build:plugin
 npm pack && npm i -g ./a2a-bridge-*.tgz
 ```
 
